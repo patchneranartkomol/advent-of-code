@@ -2,6 +2,12 @@
 
 My solutions for Advent of Code.
 
+## 2026
+
+|Day|Name|Status|
+|---|---|---|
+|[01](https://adventofcode.com/2026/day/1)|Dusty Shed|⭐ ⭐|
+
 ## 2024
 
 |Day|Name|Status|
