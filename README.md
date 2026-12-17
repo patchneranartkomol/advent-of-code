@@ -8,6 +8,7 @@ My solutions for Advent of Code.
 |---|---|---|
 |[01](https://adventofcode.com/2026/day/1)|Dusty Shed|⭐ ⭐|
 |[02](https://adventofcode.com/2026/day/2)|Fulminating Farmland|⭐ ⭐|
+|[02](https://adventofcode.com/2026/day/3)|Foggy Forest|⭐ |
 
 ## 2024
 
